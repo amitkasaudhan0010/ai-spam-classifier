@@ -4,6 +4,13 @@ An end-to-end machine learning application that classifies text messages and ema
 
 ---
 
+## 🌐 Live Demo
+
+Try the AI Spam Classifier live in your browser:  
+[👉 Open Streamlit App](https://ai-spam-classifier-001.streamlit.app/)
+
+---
+
 ## 📋 GitHub Repository Description
 An advanced Python-based AI Spam Detection system built with Scikit-Learn and Streamlit. It automates dataset ingestion from the UCI Machine Learning Repository, performs TF-IDF vectorization, trains a robust Logistic Regression classifier, evaluates model metrics, provides an interactive web interface for real-time inference, and includes a full test suite.
 
