@@ -1,11 +1,18 @@
-
 import os
 import joblib
+from src.train import train_model
 
 MODEL_PATH = "models/spam_classifier.joblib"
 
 
 def load_model():
+    if not os.path.exists(MODEL_PATH):
+        print("Model not found. Training model automatically for live environment...")
+        try:
+            train_model()
+        except Exception as e:
+            print(f"Auto-training failed: {e}")
+
     if not os.path.exists(MODEL_PATH):
         raise FileNotFoundError(
             "Model not found. Run python -m src.train first."
